@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 404" width="1080" height="404" role="img" aria-labelledby="title desc">
+<title id="title">When speech features go missing</title>
+<desc id="desc">Two queries pool BERT tokens using audiovisual context. A learned gate combines word and audiovisual sentiment scores. Four consecutive acoustic slots are zeroed.</desc>
+<rect x="0" y="0" width="1080" height="404" rx="18" fill="#F5F9FA" stroke="none" stroke-width="1.5" />
+<text x="32" y="42" font-family="Consolas, Liberation Mono, monospace" fill="#08796F" font-size="17" font-weight="700" letter-spacing="1.6" text-anchor="start">01   INPUTS</text>
+<text x="363" y="42" font-family="Consolas, Liberation Mono, monospace" fill="#08796F" font-size="17" font-weight="700" letter-spacing="1.6" text-anchor="start">02   CONTEXT AND POOLING</text>
+<text x="825" y="42" font-family="Consolas, Liberation Mono, monospace" fill="#08796F" font-size="17" font-weight="700" letter-spacing="1.6" text-anchor="start">03   PREDICTION</text>
+<rect x="32" y="74" width="258" height="99" rx="12" fill="#FFFFFF" stroke="#D5E0E3" stroke-width="1.5" />
+<text x="55" y="111" font-family="Arial, Liberation Sans, sans-serif" fill="#10283B" font-size="24" font-weight="700" letter-spacing="0" text-anchor="start">BERT tokens</text>
+<text x="55" y="145" font-family="Arial, Liberation Sans, sans-serif" fill="#435F70" font-size="19" font-weight="400" letter-spacing="0" text-anchor="start">768 dimensions</text>
+<rect x="32" y="201" width="258" height="167" rx="12" fill="#FFFFFF" stroke="#D5E0E3" stroke-width="1.5" />
+<text x="55" y="235" font-family="Arial, Liberation Sans, sans-serif" fill="#10283B" font-size="23" font-weight="700" letter-spacing="0" text-anchor="start">Speech features</text>
+<rect x="55" y="251" width="29" height="33" rx="4" fill="#C9EEE7" stroke="none" stroke-width="1.5" />
+<path d="M63 268l3 3 5 -11 3 14 3 -6" stroke="#08796F" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<rect x="91" y="251" width="29" height="33" rx="4" fill="#FCE8DB" stroke="none" stroke-width="1.5" />
+<text x="105.5" y="274" font-family="Consolas, Liberation Mono, monospace" fill="#BB481F" font-size="19" font-weight="700" letter-spacing="0" text-anchor="middle">0</text>
+<rect x="127" y="251" width="29" height="33" rx="4" fill="#FCE8DB" stroke="none" stroke-width="1.5" />
+<text x="141.5" y="274" font-family="Consolas, Liberation Mono, monospace" fill="#BB481F" font-size="19" font-weight="700" letter-spacing="0" text-anchor="middle">0</text>
+<rect x="163" y="251" width="29" height="33" rx="4" fill="#FCE8DB" stroke="none" stroke-width="1.5" />
+<text x="177.5" y="274" font-family="Consolas, Liberation Mono, monospace" fill="#BB481F" font-size="19" font-weight="700" letter-spacing="0" text-anchor="middle">0</text>
+<rect x="199" y="251" width="29" height="33" rx="4" fill="#FCE8DB" stroke="none" stroke-width="1.5" />
+<text x="213.5" y="274" font-family="Consolas, Liberation Mono, monospace" fill="#BB481F" font-size="19" font-weight="700" letter-spacing="0" text-anchor="middle">0</text>
+<rect x="235" y="251" width="29" height="33" rx="4" fill="#C9EEE7" stroke="none" stroke-width="1.5" />
+<path d="M243 268l3 3 5 -11 3 14 3 -6" stroke="#08796F" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<text x="55" y="309" font-family="Arial, Liberation Sans, sans-serif" fill="#BB481F" font-size="18" font-weight="400" letter-spacing="0" text-anchor="start">Four missing slots</text>
+<text x="55" y="347" font-family="Arial, Liberation Sans, sans-serif" fill="#10283B" font-size="21" font-weight="700" letter-spacing="0" text-anchor="start">+ Visual features</text>
+<rect x="364" y="74" width="361" height="99" rx="12" fill="#DEF4EF" stroke="#92D1C4" stroke-width="1.5" />
+<text x="388" y="111" font-family="Arial, Liberation Sans, sans-serif" fill="#10283B" font-size="24" font-weight="700" letter-spacing="0" text-anchor="start">Two attention queries</text>
+<text x="388" y="145" font-family="Arial, Liberation Sans, sans-serif" fill="#08796F" font-size="20" font-weight="400" letter-spacing="0" text-anchor="start">75% attention + 25% mean</text>
+<rect x="364" y="265" width="361" height="103" rx="12" fill="#E3EFF7" stroke="#ACCDE1" stroke-width="1.5" />
+<text x="388" y="303" font-family="Arial, Liberation Sans, sans-serif" fill="#10283B" font-size="24" font-weight="700" letter-spacing="0" text-anchor="start">Audiovisual context</text>
+<text x="388" y="338" font-family="Arial, Liberation Sans, sans-serif" fill="#435F70" font-size="19" font-weight="400" letter-spacing="0" text-anchor="start">RECAP features → 48 dimensions</text>
+<path d="M290 124H361" stroke="#435F70" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<path d="M353 118l8 6 -8 6" stroke="#435F70" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<path d="M290 316H361" stroke="#435F70" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<path d="M353 310l8 6 -8 6" stroke="#435F70" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<path d="M389 265V177" stroke="#08796F" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<path d="M383 185l6 -8 6 8" stroke="#08796F" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<text x="407" y="225" font-family="Arial, Liberation Sans, sans-serif" fill="#08796F" font-size="19" font-weight="700" letter-spacing="0" text-anchor="start">Adjust query weights</text>
+<path d="M725 124H769V191H822" stroke="#435F70" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<path d="M814 185l8 6 -8 6" stroke="#435F70" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<path d="M725 316H769V243H822" stroke="#435F70" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<path d="M814 237l8 6 -8 6" stroke="#435F70" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<rect x="825" y="115" width="222" height="201" rx="14" fill="#10283B" stroke="none" stroke-width="1.5" />
+<text x="936" y="163" font-family="Arial, Liberation Sans, sans-serif" fill="#F8FCFC" font-size="24" font-weight="700" letter-spacing="0" text-anchor="middle">Gated fusion</text>
+<text x="936" y="199" font-family="Arial, Liberation Sans, sans-serif" fill="#61E2C6" font-size="19" font-weight="400" letter-spacing="0" text-anchor="middle">0.15 ≤ g ≤ 0.85</text>
+<path d="M850 222H1022" stroke="#486477" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<text x="936" y="259" font-family="Arial, Liberation Sans, sans-serif" fill="#F8FCFC" font-size="23" font-weight="700" letter-spacing="0" text-anchor="middle">Sentiment</text>
+<text x="936" y="288" font-family="Arial, Liberation Sans, sans-serif" fill="#F8FCFC" font-size="23" font-weight="700" letter-spacing="0" text-anchor="middle">score</text>
+</svg>
